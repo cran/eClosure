@@ -17,7 +17,10 @@
 0.9.6
 - Updated CITATION file
 
-0.9-7
+0.9.7
 - Fixed integer overflow error in closedeBH (Thanks to Yuxiao Jing for the bug report)
 - Fixed a bug in cSu, approximate applying the Lambert correction twice
 - Fixed some minor code and documentation errors
+
+0.9.8
+- Fixed error in closedBY (off-by-one in removal of e_out contribution). Thanks to Yuxiao Jing for the bug report.

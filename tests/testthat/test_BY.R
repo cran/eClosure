@@ -281,3 +281,16 @@ test_that("regression: no heap-buffer-overflow when r=1 and s=m (was cBY.cpp:222
   expect_no_error(closedBY(p, set = m, alpha = 0.05, approximate = FALSE))
 })
 
+# ===========================================================================
+# REGRESSION: off-by-one in removal of e_out contribution (u-loop in cBY.cpp)
+# ===========================================================================
+
+test_that("set mode: S = set itself can be the violating subset", {
+      # S = {2,3}: alpha * e_S = 1/ceil(2*1.5*0.03/0.05) = 0.5 < |S ∩ R|/|R| = 1
+      expect_false(closedBY(c(0.001, 0.03, 0.04), set = c(2, 3), alpha = 0.05))
+})
+
+test_that("discovery mode: no rejections when every top-r set has a violating S", {
+    # r = 2 fails at S = {1,2,4,5,6} (alpha * e_S = 5/6 < 1); r = 1 fails too
+    expect_equal(closedBY(c(0.005, 0.01, 0.015, 0.185, 0.255, 0.35), alpha = 0.05), 0)
+})

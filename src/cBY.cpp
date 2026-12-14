@@ -218,9 +218,10 @@ List cBY_check_cpp(NumericVector p,   // length m, layout described above
         return List::create(Named("res") = false, Named("at_s") = s);
       }
 
-      // Remove e_out contribution for slot v+1 (which won't be in S for u+1)
-      // e_out[v+1] stores e-value of p_out[v] (0-indexed); v = s-u, so slot = v+1
-      sum_e_out -= e_out[v + 1];
+      // Remove the e_out contribution that leaves S when u -> u+1 (v -> v-1).
+      // S currently holds p_out[0..v-1], i.e. slots 1..v of e_out
+      // (slot k = e-value of the k-th largest p_out). Slot v is the one dropped.
+      sum_e_out -= e_out[v];
     }
 
     // Recurse into both sub-intervals

@@ -1,5 +1,5 @@
-44dd1c1d136e16b97b52b3aaa39082fc *ChangeLog
-43cbcbdb4ef0acfc9e985f7326c7d49c *DESCRIPTION
+7301e098e700f60e0d16a55d209144db *ChangeLog
+f4c8b3f92cf7140c75c81d3d91d0edd1 *DESCRIPTION
 c067cb9bfcec0cb6ec19faddacd0602c *NAMESPACE
 8f0b160987166847f05d41ccd9cb3efe *R/RcppExports.R
 c609c5dd29753accb963c044e7b4869e *R/cBH_wrapper.R
@@ -15,11 +15,11 @@ a5be464f7679b84c71517d95b92c8b7a *man/closedBY.Rd
 6c80e012647f18efe5c45b4851c96324 *man/eClosure.Rd
 f4264e988a8149550855750f4bb4ee94 *src/RcppExports.cpp
 0c301bc14f6ea4b34bc26a7a5adc72b6 *src/cBH.cpp
-67de606f8cf707c717773611323a994d *src/cBY.cpp
+50b46866fdc0a9e56153c68edb594188 *src/cBY.cpp
 c714d3f1c9f535b4ba8bed25717a7ef7 *src/cSu.cpp
 01ac101c0c49589a06e8305226576dd3 *src/ceBH.cpp
 d6a430769d79262af096cc0b34dfb28f *tests/testthat.R
 2bda6aae03ddf44271b631b52e0fef8f *tests/testthat/test_BH.R
-921e5ca0654cfc6b311b93d5419a884a *tests/testthat/test_BY.R
+2f2a083ab7a73804e1dba62706fdfc79 *tests/testthat/test_BY.R
 2edbc9ecb49b5e77554be9c0a74a9d73 *tests/testthat/test_Su.R
 01cb1ea5164675dbe46a919063c3dde0 *tests/testthat/test_ceBH.R

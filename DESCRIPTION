@@ -1,7 +1,7 @@
 Package: eClosure
 Type: Package
 Title: Methods Based on the e-Closure Principle
-Version: 0.9.7
+Version: 0.9.8
 Authors@R: c(
     person(
       "Jelle", "Goeman",
@@ -20,7 +20,8 @@ Encoding: UTF-8
 Suggests: testthat (>= 3.0.0)
 Config/testthat/edition: 3
 Config/roxygen2/version: 8.1.1
-Packaged: 2026-10-19 13:20:58 UTC; jelle
+RoxygenNote: 7.3.3
+Packaged: 2026-12-14 11:40:31 UTC; jjgoeman
 Author: Jelle Goeman [aut, cre]
 Repository: CRAN
-Date/Publication: 2026-10-21 23:20:02 UTC
+Date/Publication: 2026-12-14 12:00:08 UTC
